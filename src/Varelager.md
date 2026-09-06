@@ -25,6 +25,7 @@ tags: []
 
 #ingredient
 
+- [x] Kakao ^kakao
 - [x] Melk ^melk
 - [x] Vin ^vin
 - [x] Vodka ^vodka
@@ -42,6 +43,7 @@ tags: []
 - [x] Avokado ^avokado
 - [x] [[Banan]] ^banan
 - [x] Basilikum ^basilikum
+- [x] Chili ^chili
 - [x] Mango ^mango
 - [x] Paprika ^paprika
 - [x] Potet ^potet
@@ -49,6 +51,7 @@ tags: []
 - [x] Salat ^salat
 - [x] Sopp ^sopp
 - [x] Tomat ^tomat
+- [x] Tomatpure ^tomatpure
 
 ## Hermetikk med mer
 
@@ -117,6 +120,7 @@ tags: []
 
 - [x] Blåmuggost ^blamuggost
 - [x] Brunost ^brunost
+- [x] Cottage cheese ^cottage-cheese
 - [x] Egg ^egg
 - [x] Fløte ^flote
 - [x] Halloumi ^halloumi

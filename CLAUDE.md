@@ -16,14 +16,25 @@ Use the Obsidian CLI skill when working with the wiki.
 
 ## Workflow
 
-New recipes arrive in `src/raw/` — scraped, imported, or drafted externally. Claude
-reads `src/raw/` but never edits it. After reviewing a raw file, Claude places the
-polished recipe in the correct wiki category under `src/`. All other files in `src/`
-(except `src/raw/`) are Claude's domain to create and edit.
+New recipes arrive in `src/raw/` — scraped, imported, or drafted externally. When a new
+file appears in `src/raw/`, Claude:
 
-Prepend an entry to `src/CHANGELOG.md` with the date, source name, and what changed —
-newest entry goes at the top. A single source may touch 10-15 wiki pages. That is
-normal.
+1. Reads the raw file.
+2. Ensures all referenced files (ingredients, authors, etc.) exist. If not, creates
+   them.
+3. Creates a polished recipe in the correct wiki category under `src/` (e.g., `Bakst/`,
+   `Dessert/`, `Enkel servering/`, `Hovedretter/`).
+   - **File name:** Use the recipe title from the source, formatted as
+     `Tittel På Oppskriften.md` (uppercase with whitespace).
+   - **YAML frontmatter:** Format with proper line breaks and indentation for
+     readability and parsing.
+   - **Wikilinks:** Use lowercase for all ingredient links unless they are the first
+     word in a sentence or list item (e.g., `[[egg]]` but `[[Egg]] og melk`).
+4. Never edits or deletes anything in `src/raw/`.
+5. Prepends an entry to `src/CHANGELOG.md` with the date, source name, and what changed
+   — newest entry goes at the top.
+
+All other files in `src/` (except `src/raw/`) are Claude's domain to create and edit.
 
 ## Architecture
 
