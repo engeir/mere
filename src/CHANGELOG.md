@@ -4,6 +4,19 @@ aliases: []
 tags: []
 ---
 
+## 2026-12-22 — Risotto med spinat og sitron
+
+- `Hovedretter/Risotto med spinat og sitron.md`: ny oppskrift fra Rema
+  (https://www.rema.no/oppskrifter/ris/risotto-med-spinat-og-sitron/).
+- `Attachments/risotto-med-spinat-og-sitron/`: hero-bilde fra
+  `src/raw/20261128_192842.jpg` (brukerens eget bilde), beskjært til 2:1 og konvertert
+  til webp.
+- `Forfattere/Rema.md`: ny forfatter.
+- `Ingredienser/Hvitvin.md`: ny ingrediens, satt som barn av `[[Vin]]`.
+- `Ingredienser/Vin.md`: ny ingrediens-kategori.
+- `Ingredienser/Muskatnøtt.md`: ny ingrediens, satt som barn av `[[Krydder]]`.
+- `Ingredienser/Rødvin.md`: lagt til `parent: [[Vin]]`.
+
 ## 2026-09-06 — Proteinbrød i langpanne
 
 - `Bakst/Proteinbrød i langpanne.md`: ny oppskrift fra Det søte liv (src/raw/Proteinbrød

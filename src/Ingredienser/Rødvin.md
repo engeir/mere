@@ -5,6 +5,8 @@ aliases:
   - rødvin
 
 tags: []
+parent:
+  - "[[Vin]]"
 ---
 
 # Rødvin
