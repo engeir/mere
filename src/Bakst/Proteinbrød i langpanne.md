@@ -13,16 +13,16 @@ cover:
   - Attachments/proteinbrod-i-langpanne/proteinbrod-i-langpanne.webp
 description: 30 min | Enkel
 ingredients:
-  - "[[cottage cheese]]"
-  - "[[egg]]"
-  - "[[havregryn]]"
-  - "[[grov sammalt hvetemel]]"
-  - "[[melk]]"
-  - "[[bakepulver]]"
-  - "[[salt]]"
-  - "[[solsikkekjerner]]"
-  - "[[gresskarkjerner]]"
-  - "[[sesamfrø]]"
+  - "[[Cottage cheese]]"
+  - "[[Egg]]"
+  - "[[Havregryn]]"
+  - "[[Grov sammalt hvetemel]]"
+  - "[[Melk]]"
+  - "[[Bakepulver]]"
+  - "[[Salt]]"
+  - "[[Solsikkekjerner]]"
+  - "[[Gresskarkjerner]]"
+  - "[[Sesamfrø]]"
 permalink: proteinbrod-i-langpanne
 ---
 
