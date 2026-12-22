@@ -42,10 +42,10 @@ permalink: proteinbrod-i-langpanne
 
 #ingredient
 
-- [x] 800 g [[cottage cheese]]
-- [x] 8 stk [[egg]]
-- [x] 600 g [[havregryn]] (små, lettkokte)
-- [x] 3 dl [[grov sammalt hvetemel]]
+- [x] 400 g [[cottage cheese]]
+- [x] 4 stk [[egg]]
+- [x] 300 g [[havregryn]] (små, lettkokte)
+- [x] 100 g [[grov sammalt hvetemel]]
 - [x] 1 dl [[melk]]
 - [x] 1,5 ss [[bakepulver]]
 - [x] 1 ts [[salt]]
