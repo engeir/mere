@@ -4,6 +4,16 @@ aliases: []
 tags: []
 ---
 
+## 2026-12-22 — Gresk hakkebiff med couscous
+
+- `Hovedretter/Gresk hakkebiff med couscous.md`: ny oppskrift fra HelloFresh
+  (https://www.hellofresh.no/recipes/greskinspirert-hakkebiff-68ac4cf87e1f6c64ca681ff3);
+  tittel tilpasset etter repo-konvensjonene.
+- `Attachments/gresk-hakkebiff-med-couscous/`: hero-bilde fra
+  `src/raw/20260909_203218.jpg` (brukerens eget bilde), beskjært til 2:1 og konvertert
+  til webp.
+- `Ingredienser/Gresk salatost.md`: ny ingrediens, satt som barn av `[[Ost]]`.
+
 ## 2026-12-22 — Risotto med spinat og sitron
 
 - `Hovedretter/Risotto med spinat og sitron.md`: ny oppskrift fra Rema
