@@ -13,6 +13,7 @@ tags: []
 - [x] Gelatin ^gelatin
 - [x] Bakepapir ^bakepapir
 - [x] Gjær ^gjaer
+- [x] Gjær, søte deiger ^gjaer-sot
 - [x] Sukker ^sukker
 
 ## Brødvarer
@@ -70,6 +71,7 @@ tags: []
 
 - [x] Dorens ^dorens
 - [x] Dopapir ^dopapir
+- [x] Klesrulle ^klesrulle
 - [x] Leppepomade ^leppepomade
 - [x] Shampoo ^shampoo
 - [x] Tannkrem ^tannkrem
@@ -113,6 +115,8 @@ tags: []
 - [x] Byggryn ^byggryn
 - [x] [[Havregryn]] ^havregryn
 - [x] [[Hvetemel]] ^hvetemel
+- [x] Speltmel ^speltmel
+- [x] Sammalt hvetemel fullkorn ^sammalt-hvetemel-fullkorn
 
 ## Meieri
 
@@ -146,6 +150,8 @@ tags: []
 #ingredient
 
 - [x] Couscous ^couscous
+- [x] Grønnsaksbuljong ^gronnsaksbuljong
+- [x] Kyllingbuljong ^kyllingbuljong
 - [x] Nudler ^nudler
 - [x] Pasta ^pasta
 - [x] Ris ^ris
@@ -163,7 +169,10 @@ tags: []
 - [x] Kardemomme ^kardemomme
 - [x] Matolje ^matolje
 - [x] Olivenolje ^olivenolje
+- [x] Pepper ^pepper
 - [x] [[Safran]] ^safran
+- [x] Fint salt ^fint-salt
+- [x] Grovt salt ^grovt-salt
 - [x] Soyasaus ^soyasaus
 - [x] Tacosalsa ^tacosalsa
 
