@@ -4,6 +4,12 @@ aliases: []
 tags: []
 ---
 
+## 2026-12-22 — Smuldrepai
+
+- `Dessert/Smuldrepai.md`: ny oppskrift fra brukeren Eirik Rolland Enger.
+- `Attachments/smuldrepai/`: hero-bilde fra `src/raw/20260920_100613.jpg`, beskjært til
+  2:1 og konvertert til webp.
+
 ## 2026-12-22 — Gresk hakkebiff med couscous
 
 - `Hovedretter/Gresk hakkebiff med couscous.md`: ny oppskrift fra HelloFresh
