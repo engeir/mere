@@ -53,17 +53,17 @@ permalink: gresk-hakkebiff-med-couscous
 
 #ingredient
 
-- [ ] 250 g [[Kjøttdeig|kjøttdeig av storfe og svin]]
+- [x] 250 g [[Kjøttdeig|kjøttdeig av storfe og svin]]
 - [ ] 25 g [[Brødrasp|brødrasp]]
-- [ ] 1 stk [[Squash|squash]]
+- [x] 1 stk [[Squash|squash]]
 - [x] 1 stk [[Rødløk|løk]]
-- [ ] 1 stk [[Sitron|sitron]]
-- [ ] 1 stk [[Tomat|tomat]]
+- [x] 1 stk [[Sitron|sitron]]
+- [x] 1 stk [[Tomat|tomat]]
 - [x] 2 g [[Middelhavsdrøm|Middelhavsdrøm]]
-- [ ] 75 g [[Yoghurt|yoghurt]]
+- [x] 75 g [[Yoghurt|yoghurt]]
 - [x] 100 g [[Couscous|couscous]]
 - [x] 4 g [[Buljong|buljong]]
-- [ ] 100 g [[Gresk salatost|gresk salatost]]
+- [x] 100 g [[Gresk salatost|gresk salatost]]
 - [x] 1 pose [[Kruspersille|persille]]
 - [x] 1 stk [[Egg|egg]]
 - [x] 2,5 dl [[Vann|vann]]

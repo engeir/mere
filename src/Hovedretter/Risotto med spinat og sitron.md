@@ -46,9 +46,9 @@ permalink: risotto-med-spinat-og-sitron
 
 #ingredient
 
-- [ ] 1 pose (200 g) [[Spinat|spinat]]
-- [ ] 2 stk [[Sjalottløk|sjalottløk]]
-- [ ] 300 g [[Risotto|risottoris]]
+- [x] 1 pose (200 g) [[Spinat|spinat]]
+- [x] 2 stk [[Sjalottløk|sjalottløk]]
+- [x] 300 g [[Risotto|risottoris]]
 - [ ] 1 dl [[Hvitvin|tørr hvitvin]] (kan sløyfes)
 - [x] 1 l [[Buljong|hønse- og grønnsaksbuljong]]
 - [x] ½ stk [[Sitron|sitron]]
